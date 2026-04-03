@@ -9,6 +9,7 @@ import { Timeline } from "@/components/Timeline";
 import { Promises } from "@/components/Promises";
 import { InteractiveApology } from "@/components/InteractiveApology";
 import { Ending } from "@/components/Ending";
+import { DoodleBackground } from "@/components/DoodleBackground";
 import { motion, useScroll, useSpring } from "framer-motion";
 
 const queryClient = new QueryClient();
@@ -23,6 +24,7 @@ function Home() {
 
   return (
     <main className="min-h-screen w-full relative overflow-x-hidden">
+      <DoodleBackground />
       <motion.div
         className="fixed top-0 left-0 right-0 h-1 bg-primary origin-left z-50"
         style={{ scaleX }}
