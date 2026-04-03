@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=Montserrat:ital,wght@0,300..700;1,300..500&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
 @import "tailwindcss";
 @import "tw-animate-css";
 @plugin "@tailwindcss/typography";
@@ -109,7 +109,7 @@
   --chart-4: 20 25% 90%;
   --chart-5: 0 60% 50%;
 
-  --app-font-sans: 'Playfair Display', serif;
+  --app-font-sans: 'Montserrat', sans-serif;
   --app-font-serif: 'Playfair Display', serif;
   --app-font-mono: monospace;
   --app-font-handwriting: 'Caveat', cursive;
